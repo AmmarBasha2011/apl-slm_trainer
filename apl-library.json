@@ -1,0 +1,20 @@
+{
+  "name": "slm_trainer",
+  "package": "slm-trainer",
+  "version": "1.0.0",
+  "title": "مكتبة slm_trainer — مكتبة slm_trainer للغة APL للغة APL",
+  "description": "مكتبة slm_trainer للغة APL. كلمات عربية للغة APL تلف حزمة slm_trainer.",
+  "entry": "slm_trainer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "slm-trainer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "slm_trainer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-slm_trainer"
+}
