@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة slm_trainer للغة APL
 
 مكتبة slm_trainer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `slm_trainer`.
